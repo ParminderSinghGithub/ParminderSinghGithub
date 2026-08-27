@@ -5,9 +5,8 @@
 # Building AI/ML systems across models, data, and software.
 
 <p>
-  I work across machine learning, backend systems, retrieval, and applied AI —
-  building systems that connect models with reliable data pipelines, APIs,
-  and real-world constraints.
+  I build across machine learning, backend systems, retrieval, and applied AI —
+  connecting models with reliable data pipelines, APIs, and real-world constraints.
 </p>
 
 </div>
@@ -30,14 +29,11 @@ systems, vector retrieval, computer vision, cloud data pipelines, and embedded M
 
 <div align="center">
 
-| **5** | **850k+** | **100k** | **191** | **20 Hz** |
-|:---:|:---:|:---:|:---:|:---:|
-| FastAPI services | rows processed | profiles indexed | automated tests | edge inference |
+| **5** | **850k+** | **100k** | **20 Hz** |
+|:---:|:---:|:---:|:---:|
+| FastAPI services | records processed | profiles indexed | edge inference |
 
 </div>
-
-This includes recommendation systems, multimodal ML pipelines, GenAI document
-systems, vector retrieval, computer vision, cloud data pipelines, and embedded ML inference.
 
 ---
 
@@ -49,7 +45,7 @@ systems, vector retrieval, computer vision, cloud data pipelines, and embedded M
 
 ### 🔷 [Atlas](https://github.com/ParminderSinghGithub/Atlas)
 
-**Recommendation · ML · Backend**
+**Recommendation Systems · ML · Backend**
 
 Recommendation platform built around **5 FastAPI services**, LightGBM LambdaRanker, Redis session intent, PostgreSQL preference profiles, and Dockerized services.
 
@@ -63,7 +59,7 @@ Recommendation platform built around **5 FastAPI services**, LightGBM LambdaRank
 
 ### 🟣 [Sentinel](https://github.com/ParminderSinghGithub/Sentinel)
 
-**Multimodal ML · NLP · Constrained Inference**
+**Multimodal ML · NLP · Inference**
 
 Workforce risk intelligence system combining a **380-feature PyTorch MLP** with a DistilBERT classifier fine-tuned with LoRA through calibrated late fusion.
 
@@ -123,11 +119,11 @@ Includes a **25-step pre-flight health validator** enforcing vector and artifact
 
 ### 🟡 [WeatherScope](https://github.com/ParminderSinghGithub/WeatherScope-CloudCommanders)
 
-**Cloud · Scientific Data · NASA Space Apps**
+**Cloud Data · Scientific Computing · NASA**
 
 Climatological risk platform using NASA Earthdata Cloud with direct S3 access and xarray-based slicing, backed by an asynchronous NASA POWER API fallback.
 
-**NASA Space Apps 2025 — Global Nominee**
+**NASA Space Apps Challenge 2025 — Global Nominee**
 
 `FastAPI` `xarray` `Three.js` `NASA APIs`
 
@@ -137,13 +133,23 @@ Climatological risk platform using NASA Earthdata Cloud with direct S3 access an
 
 ---
 
+## Backend Engineering
+
+### [BalanceBoard](https://github.com/ParminderSinghGithub/BalanceBoard)
+
+**Node.js · Backend · REST APIs**
+
+Backend-focused application demonstrating server-side application development, API design, and service-oriented engineering with Node.js.
+
+---
+
 ## Open Source
 
 ### [sktime-mcp](https://github.com/sktime/sktime-mcp)
 
 **3 merged pull requests**
 
-Contributed fixes across validation, portability, and MCP interface consistency.
+Contributed fixes spanning validation, cross-platform portability, and MCP interface consistency.
 
 | PR | Contribution |
 |:---:|---|
@@ -168,7 +174,7 @@ Contributed fixes across validation, portability, and MCP interface consistency.
 
 ---
 
-## Technical Focus
+## Technical Stack & Focus
 
 <table>
 <tr>
@@ -176,7 +182,7 @@ Contributed fixes across validation, portability, and MCP interface consistency.
 
 ### Machine Learning
 
-PyTorch · scikit-learn · LightGBM · TensorFlow/Keras · Transformers · PEFT/LoRA · FAISS · multimodal fusion
+PyTorch · scikit-learn · LightGBM · TensorFlow/Keras · Transformers · PEFT/LoRA · multimodal fusion
 
 </td>
 
@@ -219,8 +225,8 @@ Selected among **1,290+ Global Nominees from 11,500+ submissions worldwide**
 
 &nbsp;
 
-🎓 **GATE 2026 — Data Science & AI**  
-**All India Rank 348**
+🎓 **GATE 2026**  
+**AIR 348 — Data Science & AI** · **AIR 2040 — Computer Science**
 
 </div>
 
