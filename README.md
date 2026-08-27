@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=8&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F97316,100:FACC15&height=7&section=header" width="100%"/>
 
 # Building AI/ML systems across models, data, and software.
 
@@ -20,13 +20,8 @@ My projects span the path from **models and data to complete AI/ML systems**:
 
 <div align="center">
 
-```mermaid
-flowchart LR
-    A["Models & Data"] --> B["Inference & Retrieval"]
-    B --> C["APIs & Services"]
-    C --> D["Testing & Reliability"]
-    D --> E["Systems & Deployment"]
-```
+| **Models & Data** | → | **Inference & Retrieval** | → | **APIs & Services** | → | **Reliability** | → | **Systems** |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 </div>
 
@@ -37,9 +32,12 @@ systems, vector retrieval, computer vision, cloud data pipelines, and embedded M
 
 | **5** | **850k+** | **100k** | **191** | **20 Hz** |
 |:---:|:---:|:---:|:---:|:---:|
-| FastAPI services | records processed | profiles indexed | automated tests | edge inference |
+| FastAPI services | rows processed | profiles indexed | automated tests | edge inference |
 
 </div>
+
+This includes recommendation systems, multimodal ML pipelines, GenAI document
+systems, vector retrieval, computer vision, cloud data pipelines, and embedded ML inference.
 
 ---
 
