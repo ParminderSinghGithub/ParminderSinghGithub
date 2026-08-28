@@ -135,7 +135,7 @@ Climatological risk platform using NASA Earthdata Cloud with direct S3 access an
 
 ## Backend Engineering
 
-### [BalanceBoard](https://github.com/ParminderSinghGithub/BalanceBoard)
+### [BalanceBoard](https://github.com/ParminderSinghGithub/Balance-Board)
 
 **Node.js · Backend · REST APIs**
 
