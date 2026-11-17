@@ -151,7 +151,7 @@ Urban navigation and road hazard mitigation platform ingesting mobile accelerome
 
 `Django REST` `React` `Leaflet` `Celery` `Redis`
 
-### 📈 [TariffFloat](https://github.com/ParminderSinghGithub/TariffFloat)
+### 📈 [TariffFloat](https://github.com/ParminderSinghGithub/TariffFloat-V1)
 
 **Tabular Machine Learning · Chained Economic Simulation**
 
