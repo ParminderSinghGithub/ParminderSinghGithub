@@ -8,8 +8,6 @@
   Connecting machine learning, retrieval, and autonomous agents with reliable APIs, deterministic guardrails, and evaluation harnesses.
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/parminder-singh-tech) · [Email](mailto:tech.singh.parminder@gmail.com)
-
 </div>
 
 - **AI/ML & Retrieval:** Two-stage ranking (`LightGBM`), multimodal fusion (`PyTorch` + `LoRA`), `FAISS`/`pgvector` + `CrossEncoder` RAG, and `PySpark` ETL.
@@ -27,7 +25,7 @@
 ### 🛡️ [AuditFlow](https://github.com/ParminderSinghGithub/AuditFlow)
 Cyclic LangGraph compliance agent inspecting live web targets via Playwright + MCP against pgvector/FTS5 controls, with zero-hallucination guardrails and HITL `interrupt()` sign-off.
 
-**46 tests** · **100% recall (18 evals, 5.0/5 faithfulness)** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
+**46 tests** · **100% recall (18 evals, 5/5 faithfulness)** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
 
 `LangGraph` `pgvector` `Playwright` `MCP` `FastAPI`
 
