@@ -10,10 +10,6 @@
 
 </div>
 
-- **AI/ML & Retrieval:** Two-stage ranking (`LightGBM`), multimodal fusion (`PyTorch` + `LoRA`), `FAISS`/`pgvector` + `CrossEncoder` RAG, and `PySpark` ETL.
-- **Agents & Evals:** Stateful `LangGraph` + `MCP` workflows with deterministic guardrails, `HITL` checkpointing, `LangSmith` tracing, and `LLM-as-judge` harnesses.
-- **Backend & Systems:** Async `FastAPI` and `Node.js` microservices, `PostgreSQL` row-level concurrency, `Redis`, `Docker`, `Kubernetes`, and `C++` edge inference.
-
 ---
 
 ## Selected Systems
@@ -25,7 +21,7 @@
 ### 🛡️ [AuditFlow](https://github.com/ParminderSinghGithub/AuditFlow)
 Cyclic LangGraph compliance agent inspecting live web targets via Playwright + MCP against pgvector/FTS5 controls, with zero-hallucination guardrails and HITL `interrupt()` sign-off.
 
-**46 tests** · **100% recall (18 evals, 5/5 faithfulness)** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
+**46 tests** · **100% recall (18 evals, 5.0/5 faithfulness)** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
 
 `LangGraph` `pgvector` `Playwright` `MCP` `FastAPI`
 
@@ -93,7 +89,8 @@ Retrieval engine indexing 100,000 profiles in FAISS (`IndexFlatIP`) with 768-dim
 
 ## Open Source
 
-* **Open Source Contributor:** Merged PRs across AI/ML and developer-tooling repositories—including **[sktime-mcp](https://github.com/sktime/sktime-mcp)** ([#216](https://github.com/sktime/sktime-mcp/pull/216), [#225](https://github.com/sktime/sktime-mcp/pull/225), [#298](https://github.com/sktime/sktime-mcp/pull/298): pipeline validation, regression tests, cross-platform fixes) and **[GitNexus](https://github.com/abhigyanpatwari/GitNexus)** ([#4443](https://github.com/abhigyanpatwari/GitNexus/pull/4443)).
+* **[sktime-mcp](https://github.com/sktime/sktime-mcp)** — **3 merged PRs** ([#216](https://github.com/sktime/sktime-mcp/pull/216), [#225](https://github.com/sktime/sktime-mcp/pull/225), [#298](https://github.com/sktime/sktime-mcp/pull/298)): fixed MCP pipeline composition validation with regression tests, eliminated POSIX `/tmp` assumptions, and migrated deprecated estimator-discovery interfaces.
+* **[GitNexus](https://github.com/abhigyanpatwari/GitNexus)** — **Merged PR** ([#4443](https://github.com/abhigyanpatwari/GitNexus/pull/4443)).
 
 ---
 
