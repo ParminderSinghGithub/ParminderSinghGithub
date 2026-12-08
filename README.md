@@ -2,38 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F97316,100:FACC15&height=7&section=header" width="100%"/>
 
-# Building AI/ML systems across models, data, and software.
+# Building across AI, machine learning, agents, and backend systems.
 
 <p>
-  I build across machine learning, backend systems, retrieval, and applied AI —
-  connecting models with reliable data pipelines, APIs, deterministic guardrails,
-  and real-world constraints.
+  Connecting ML models, retrieval, and agentic workflows with reliable APIs, deterministic guardrails, and evaluation harnesses.
 </p>
 
-</div>
-
----
-
-## What I Build
-
-My projects span the path from **models and data to complete AI/ML systems**:
-
-<div align="center">
-
-| **Models & Data** |  →  | **Inference & Retrieval** |  →  | **APIs & Services** |  →  | **Reliability** |  →  | **Systems** |
-| :---------------: | :-: | :-----------------------: | :-: | :-----------------: | :-: | :-------------: | :-: | :---------: |
-
-</div>
-
-This includes recommendation platforms, event-driven AI systems, multimodal ML,
-production RAG and document intelligence, large-scale vector retrieval, and embedded ML inference —
-with **testing, validation, guardrails, failover, and resource constraints treated as first-class system concerns.**
-
-<div align="center">
-
-|       **5**      |    **849k+**   |     **100k**     |    **20 Hz**   |
-| :--------------: | :------------: | :--------------: | :------------: |
-| FastAPI services | rows processed | profiles indexed | edge inference |
+| **2.75M** | **343** | **849k+** | **20 Hz** |
+| :---: | :---: | :---: | :---: |
+| events modeled | automated tests | rows processed | edge inference |
 
 </div>
 
@@ -42,148 +19,81 @@ with **testing, validation, guardrails, failover, and resource constraints treat
 ## Selected Systems
 
 <table>
-
 <tr>
-
 <td width="50%" valign="top">
 
-### 🔷 [Atlas](https://github.com/ParminderSinghGithub/Atlas)
+### 🛡️ [AuditFlow](https://github.com/ParminderSinghGithub/AuditFlow)
+Cyclic LangGraph compliance agent inspecting live web targets via Playwright + FastMCP against pgvector/FTS5 controls, with zero-hallucination guardrails and HITL `interrupt()` sign-off.
 
-**Recommendation Systems · ML · Backend**
+**5/5 judge faithfulness** · **LangSmith tracing** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
 
-Recommendation platform built around **5 FastAPI services**, LightGBM LambdaRanker, Redis session intent, PostgreSQL preference profiles, and Dockerized services.
-
-**191 automated tests** · **NDCG@10: 0.9992**
-
-`FastAPI` `LightGBM` `Redis` `PostgreSQL` `Docker`
+`LangGraph` `pgvector` `Playwright` `MCP` `FastAPI`
 
 </td>
-
 <td width="50%" valign="top">
 
 ### 💳 [PaymentFlow](https://github.com/ParminderSinghGithub/PaymentFlow)
+Event-driven payment recovery backend ingesting Razorpay webhooks (HMAC-SHA256), pairing Gemini triage over MCP with a 10-invariant guardrail engine and PostgreSQL row-level locks.
 
-**Event-Driven Systems · AI Agent · Reliability**
+**343 tests** · **90.84% recovery (+29.98% uplift)** · [Live](https://paymentflow-recovery-agent.vercel.app/)
 
-Checkout recovery platform ingesting Razorpay failure webhooks, pairing Gemini advisory triage over MCP with a deterministic **10-invariant guardrail engine**, transactional row locks, and controlled recovery actions.
-
-**343 tests** · **61.71% recovery in 3,750 Monte Carlo draws (+29.98% uplift)**
-
-`FastAPI` `Gemini` `MCP` `PostgreSQL` `Docker`
+`FastAPI` `PostgreSQL` `Gemini` `MCP` `Docker`
 
 </td>
-
 </tr>
 
 <tr>
+<td width="50%" valign="top">
 
+### 🔷 [Atlas](https://github.com/ParminderSinghGithub/Atlas)
+Two-stage recommender across 5 FastAPI microservices combining LightGBM LambdaRank with real-time Redis session intent, PostgreSQL profiles, and Kubernetes deployment.
+
+**191 tests** · **NDCG@10: 0.9992** · [Live](https://atlas-six-roan.vercel.app/)
+
+`FastAPI` `LightGBM` `Redis` `PostgreSQL` `Kubernetes`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🟠 [SpectralReader](https://github.com/ParminderSinghGithub/SpectralReader)
+Document QA service auto-routing PDFs through native extraction or Tesseract OCR, FAISS + CrossEncoder two-stage RAG, and Gemini with 3-tier 429 failover.
 
-**Production RAG · Document Intelligence · Backend**
+**47 tests** · **113-call E2E benchmark** · [Live UI](https://parmindersinghgithub-spectralreader-appmain-4nyq8c.streamlit.app/)
 
-Document intelligence platform with scanned/searchable PDF detection, Tesseract OCR, FAISS dense retrieval, Cross-Encoder reranking, and Gemini QA with **3-tier HTTP 429 failover**.
-
-**47 automated tests** · **3,239-line E2E validation framework**
-
-`FastAPI` `FAISS` `Cross-Encoder` `Gemini` `Tesseract OCR`
+`FastAPI` `FAISS` `CrossEncoder` `Tesseract OCR` `Gemini`
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
-### 🟣 [Sentinel](https://github.com/ParminderSinghGithub/Sentinel)
+### 🟣 [Sentinel](https://github.com/ParminderSinghGithub/Workforce-Risk-ML)
+Multimodal risk pipeline fusing a 380-feature PyTorch MLP with a LoRA-tuned DistilBERT classifier on 849,999 rows processed via PySpark ETL and FastAPI inference.
 
-**Multimodal ML · NLP · Inference**
-
-Workforce risk intelligence system combining a **380-feature PyTorch MLP** with a DistilBERT classifier fine-tuned with LoRA through calibrated late fusion.
-
-PySpark ETL processes **849,999 rows**; inference was profiled within a **512 MB container limit**.
-
-**57 automated tests** · **86.60% holdout recall**
+**57 tests** · **86.60% holdout recall** · [Live](https://sentinel-workforce-risk-production.up.railway.app)
 
 `PyTorch` `Transformers` `LoRA` `PySpark` `FastAPI`
 
 </td>
-
-</tr>
-
-<tr>
-
-<td colspan="2" width="100%" valign="top">
+<td width="50%" valign="top">
 
 ### 🔵 [Intelligent Candidate Discovery](https://github.com/ParminderSinghGithub/India-Runs-Intelligent-Candidate-Discovery)
+Retrieval engine indexing 100,000 profiles in FAISS (`IndexFlatIP`) with 768-dim BGE embeddings and a 5-signal hybrid ranker (semantic + BM25).
 
-**Large-Scale Retrieval · Ranking · Information Retrieval**
+**25-step pre-flight validator** · [Live](https://huggingface.co/spaces/ParminderzHuggingFace/redrob-ai-candidate-ranking)
 
-Candidate discovery engine indexing **100,000 profiles** using FAISS (`IndexFlatIP`) and 768-dimensional BGE embeddings, followed by calibrated multi-criteria ranking.
-
-Includes a **25-step pre-flight health validator** enforcing vector and artifact invariants.
-
-`FAISS` `BGE` `SentenceTransformers` `PyTorch` `Python`
+`FAISS` `BGE` `BM25` `PyTorch` `Python`
 
 </td>
-
 </tr>
-
 </table>
-
----
-
-## Additional Systems & Applied Engineering
-
-### 🟢 [NoteShield](https://github.com/ParminderSinghGithub/NoteShield)
-
-**Computer Vision · Deep Learning · Explainability**
-
-Dual-head MobileNetV2 system for Indian banknote denomination and authenticity recognition, featuring Grad-CAM decision heatmaps and classical CV feature alignment.
-
-**99.10% denomination accuracy** · **100% counterfeit recall (70/70)**
-
-`TensorFlow` `MobileNetV2` `OpenCV` `Grad-CAM` `Streamlit`
-
-### 🚦 [FlowGuard](https://github.com/ParminderSinghGithub/FlowGuard)
-
-**Intelligent Mobility · Geospatial Systems · Full-Stack**
-
-Urban navigation and road hazard mitigation platform ingesting mobile accelerometer telemetry, performing rolling-median spike filtering, multi-device spatial hazard clustering, and risk-penalized graph routing.
-
-`Django REST` `React` `Leaflet` `Celery` `Redis`
-
-### 📈 [TariffFloat](https://github.com/ParminderSinghGithub/TariffFloat-V1)
-
-**Tabular Machine Learning · Chained Economic Simulation**
-
-Multi-stage chained regression pipeline using RandomForest and GradientBoosting to model tariff-to-volume-to-revenue transmission across 25 engineered interaction features with 5-fold cross-validation.
-
-**R² = 0.9854** · **MAE = 0.0412**
-
-`scikit-learn` `Gradient Boosting` `Feature Engineering` `Streamlit`
-
-### 📦 [BalanceBoard](https://github.com/ParminderSinghGithub/Balance-Board)
-
-**Node.js · Backend · REST APIs**
-
-Server-side financial management application demonstrating structured REST API design, multi-container Docker Compose orchestration, PostgreSQL relational persistence, and JWT authentication.
-
-`Node.js` `Express` `PostgreSQL` `Docker` `REST APIs`
 
 ---
 
 ## Open Source
 
-### [sktime-mcp](https://github.com/sktime/sktime-mcp)
-
-**3 merged pull requests**
-
-Contributed fixes spanning validation, cross-platform portability, and MCP interface consistency.
-
-|                           PR                          | Contribution                                                                                                                                                               |
-| :---------------------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [#216](https://github.com/sktime/sktime-mcp/pull/216) | Fixed pipeline composition validation to reject invalid forecaster → forecaster chains while preserving valid transformer → forecaster compositions, with regression tests |
-| [#225](https://github.com/sktime/sktime-mcp/pull/225) | Replaced hardcoded POSIX `/tmp` paths with `tempfile.gettempdir()` for cross-platform compatibility                                                                        |
-| [#298](https://github.com/sktime/sktime-mcp/pull/298) | Migrated documentation and simulation examples from deprecated `search_estimators` to `list_estimators(query=...)`, superseding the initial PR #212                        |
+* **Open Source Contributor:** Merged PRs across AI/ML and developer-tooling repositories—including **[sktime-mcp](https://github.com/sktime/sktime-mcp)** ([#216](https://github.com/sktime/sktime-mcp/pull/216), [#225](https://github.com/sktime/sktime-mcp/pull/225), [#298](https://github.com/sktime/sktime-mcp/pull/298): pipeline validation, regression tests, cross-platform fixes) and **[GitNexus](https://github.com/abhigyanpatwari/GitNexus)** ([#4443](https://github.com/abhigyanpatwari/GitNexus/pull/4443)).
 
 ---
 
@@ -203,86 +113,24 @@ Contributed fixes spanning validation, cross-platform portability, and MCP inter
 
 ---
 
-## Technical Stack & Focus
+## Technical Stack
 
-<table>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### Machine Learning
-
-PyTorch · scikit-learn · LightGBM · TensorFlow/Keras · Transformers · PEFT/LoRA · multimodal fusion · gradient boosting
-
-</td>
-
-<td width="50%" valign="top">
-
-### Backend & Systems
-
-FastAPI · PostgreSQL · Redis · async Python · REST APIs · Webhooks · event-driven systems · Docker · C++ · Node.js · Linux
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### Data & Retrieval
-
-FAISS · PySpark · SentenceTransformers · Cross-Encoders · Pandas · NumPy · Parquet · vector search
-
-</td>
-
-<td width="50%" valign="top">
-
-### AI Applications
-
-Gemini API · Model Context Protocol (MCP) · RAG · AI agents · tool calling · deterministic guardrails · document intelligence · Tesseract OCR · computer vision
-
-</td>
-
-</tr>
-
-</table>
+* **Languages:** Python · SQL · TypeScript · JavaScript · C++ · C · PL/pgSQL
+* **Agentic AI & Evals:** LangGraph · LangChain · LangSmith · MCP · Gemini API · HITL Checkpointing · LLM-as-Judge Evals
+* **ML, RAG & Data:** PyTorch · Transformers · PEFT/LoRA · LightGBM · scikit-learn · FAISS · pgvector · CrossEncoder · PySpark · Tesseract OCR
+* **Backend & Infra:** FastAPI · Node.js · Express · React · Playwright · PostgreSQL · Redis · Docker · Kubernetes (AKS) · GitHub Actions · Pytest
 
 ---
 
 ## Recognition
 
-<div align="center">
-
-🏆 **NASA Space Apps Challenge 2025 — Global Nominee**
-
-**[WeatherScope](https://github.com/ParminderSinghGithub/WeatherScope-CloudCommanders)** · Selected among **1,290+ Global Nominees from 11,500+ submissions & 93,000+ participants worldwide**
-
-*Climatological risk platform querying NASA Earthdata Cloud with direct S3 access via `xarray`, backed by an asynchronous 8-second NASA POWER API fallback and a 3D Three.js interactive globe.*
-
-&nbsp;
-
-🎓 **GATE 2026**
-
-**AIR 348 — Data Science & AI** · **AIR 2040 — Computer Science**
-
-</div>
+* 🏆 **NASA Space Apps Challenge 2025 — Global Nominee** ([WeatherScope](https://github.com/ParminderSinghGithub/WeatherScope-CloudCommanders)): Selected among 1,290+ Global Nominees from 11,500+ submissions worldwide.
+* 🏅 **UnvibeCode Engineering Challenge 2026 — Top 100 Merit Recognition:** Secured **Overall Rank 63** in Cohort 3 for technical investigation and open-source feedback.
+* 🎓 **GATE 2026:** **AIR 348** (Data Science & AI) · **AIR 2040** (Computer Science).
 
 ---
 
 ## Education
 
-**Rajiv Gandhi Institute of Petroleum Technology**
-
-Integrated Dual Degree (B.Tech + M.Tech) in Computer Science Engineering & Artificial Intelligence
-
-**2022 – 2027**
-
----
-
-<div align="center">
-
-<sub>Building systems where models, data, and software come together.</sub>
-
-</div>
+**Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**  
+Integrated Dual Degree (B.Tech CSE + M.Tech AI) · **2022 – 2027**
