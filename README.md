@@ -2,17 +2,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F97316,100:FACC15&height=7&section=header" width="100%"/>
 
-# Building across AI, machine learning, agents, and backend systems.
+# Engineering AI/ML systems, agentic workflows, and scalable backend services.
 
 <p>
-  Connecting ML models, retrieval, and agentic workflows with reliable APIs, deterministic guardrails, and evaluation harnesses.
+  Connecting machine learning, retrieval, and autonomous agents with reliable APIs, deterministic guardrails, and evaluation harnesses.
 </p>
 
-| **2.75M** | **343** | **849k+** | **20 Hz** |
-| :---: | :---: | :---: | :---: |
-| events modeled | automated tests | rows processed | edge inference |
+[LinkedIn](https://www.linkedin.com/in/parminder-singh-tech) · [Email](mailto:tech.singh.parminder@gmail.com)
 
 </div>
+
+- **AI/ML & Retrieval:** Two-stage ranking (`LightGBM`), multimodal fusion (`PyTorch` + `LoRA`), `FAISS`/`pgvector` + `CrossEncoder` RAG, and `PySpark` ETL.
+- **Agents & Evals:** Stateful `LangGraph` + `MCP` workflows with deterministic guardrails, `HITL` checkpointing, `LangSmith` tracing, and `LLM-as-judge` harnesses.
+- **Backend & Systems:** Async `FastAPI` and `Node.js` microservices, `PostgreSQL` row-level concurrency, `Redis`, `Docker`, `Kubernetes`, and `C++` edge inference.
 
 ---
 
@@ -23,9 +25,9 @@
 <td width="50%" valign="top">
 
 ### 🛡️ [AuditFlow](https://github.com/ParminderSinghGithub/AuditFlow)
-Cyclic LangGraph compliance agent inspecting live web targets via Playwright + FastMCP against pgvector/FTS5 controls, with zero-hallucination guardrails and HITL `interrupt()` sign-off.
+Cyclic LangGraph compliance agent inspecting live web targets via Playwright + MCP against pgvector/FTS5 controls, with zero-hallucination guardrails and HITL `interrupt()` sign-off.
 
-**5/5 judge faithfulness** · **LangSmith tracing** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
+**46 tests** · **100% recall (18 evals, 5.0/5 faithfulness)** · [Live](https://auditflow-production-febcd3ad.up.railway.app)
 
 `LangGraph` `pgvector` `Playwright` `MCP` `FastAPI`
 
