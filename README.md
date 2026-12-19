@@ -74,12 +74,12 @@ Multimodal risk pipeline fusing a 380-feature PyTorch MLP with a LoRA-tuned Dist
 </td>
 <td width="50%" valign="top">
 
-### 🔵 [Intelligent Candidate Discovery](https://github.com/ParminderSinghGithub/India-Runs-Intelligent-Candidate-Discovery)
-Retrieval engine indexing 100,000 profiles in FAISS (`IndexFlatIP`) with 768-dim BGE embeddings and a 5-signal hybrid ranker (semantic + BM25).
+### 🌫️ [InversionWatch](https://github.com/ParminderSinghGithub/InversionWatch)
+Serverless AWS super-fog & smog early-warning engine fusing NASA FIRMS hotspots with Open-Meteo 80m–2m inversions across 7 highways (21 zones) + live GPS, with 6.0-pt DynamoDB hysteresis, 180-min SNS cooldowns, Bedrock/physics fallback, and S3 outage recovery.
 
-**25-step pre-flight validator** · [Live](https://huggingface.co/spaces/ParminderzHuggingFace/redrob-ai-candidate-ranking)
+**7/7 tests** · **AWS Serverless + Bedrock** · [Live](https://inversionwatch.amplify.app/) · [Demo](https://youtu.be/Rh3UKZZrqZc)
 
-`FAISS` `BGE` `BM25` `PyTorch` `Python`
+`AWS SAM` `Lambda` `DynamoDB` `Bedrock` `TypeScript`
 
 </td>
 </tr>
@@ -113,9 +113,10 @@ Retrieval engine indexing 100,000 profiles in FAISS (`IndexFlatIP`) with 768-dim
 ## Technical Stack
 
 * **Languages:** Python · SQL · TypeScript · JavaScript · C++ · C · PL/pgSQL
-* **Agentic AI & Evals:** LangGraph · LangChain · LangSmith · MCP · Gemini API · HITL Checkpointing · LLM-as-Judge Evals
+* **Agentic AI & Evals:** LangGraph · LangChain · LangSmith · MCP · Gemini API · Amazon Bedrock · HITL Checkpointing · LLM-as-Judge Evals
 * **ML, RAG & Data:** PyTorch · Transformers · PEFT/LoRA · LightGBM · scikit-learn · FAISS · pgvector · CrossEncoder · PySpark · Tesseract OCR
-* **Backend & Infra:** FastAPI · Node.js · Express · React · Playwright · PostgreSQL · Redis · Docker · Kubernetes (AKS) · GitHub Actions · Pytest
+* **Backend & Frontend:** FastAPI · Node.js · Express · React · Vite · MapLibre GL JS · Playwright · PostgreSQL · Redis
+* **Cloud, Serverless & Infra:** AWS SAM · Lambda · API Gateway · EventBridge · DynamoDB · S3 · SNS · CloudWatch · Amplify · Docker · Kubernetes (AKS) · GitHub Actions · Pytest
 
 ---
 
